@@ -1,11 +1,11 @@
-# Muon Short Exercise 2026
+# Muon Short Exercise 2027
 
 ## Facilitators
 
-- Andrew Melo
+- Elliott Kauffman
+- Mohamed Darwish
 - Chris Cosby
-- Harshul Gupta
-- Itzelli Salazar
+- Elise Sledge
 - Richa Sharma
 - Clara Ramon Alvarez
 
@@ -41,8 +41,8 @@ ssh -L localhost:8888:localhost:8888 <YOUR USERNAME>@cmslpc-el9.fnal.gov
 If you haven't done it yet, go to your `nobackup` area (`/uscms_data/d3/<YOUR USERNAME>/`) and create a folder for the CMSDAS exercises. Once you are there you can setup the CMSSW environment and clone our repository:
 
 ```bash
-git clone https://github.com/FNALLPC/MuonDAS.git MuonDAS2026
-cd MuonDAS2026
+git clone https://github.com/FNALLPC/MuonDAS.git MuonDAS2027
+cd MuonDAS2027
 ```
 
 The following commands one has to do it *everytime you log in into a new session*. They load the
